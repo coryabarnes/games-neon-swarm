@@ -15,5 +15,5 @@ To add it to Game Vibes on Omarchy, copy the `neon-swarm` folder into `~/Games/v
 
 ## Credits
 
-- This game comes with [Omarchy](https://omarchy.org) ([source](https://github.com/basecamp/omarchy)) and is shared here under Omarchy's MIT license.
-- [three.js](https://threejs.org) 0.180.0, MIT license (`three.min.js`).
+- This game comes with [Omarchy](https://omarchy.org) ([source](https://github.com/basecamp/omarchy)) and is shared here under Omarchy's MIT license (see `LICENSE`).
+- [three.js](https://threejs.org) 0.180.0, MIT license (`three.min.js`, see `THIRD-PARTY-NOTICES`).
